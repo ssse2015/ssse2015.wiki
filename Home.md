@@ -2,13 +2,11 @@
 
 ![ssse2014logo](http://csis.pace.edu/~scharff/ssse2015/ssse2015.jpg)
 
-The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproject.org/). Students will learn about the project and develop apps with jQuery Mobile. The week-long training includes: brainstorming, team building, mobile tech, product development, UX/UI, pitching, presenting etc. We also visit companies (Google, Microsoft), startups (AppFigures), and museum ([Sony Wonder Technology Lab](http://www.sonywondertechlab.com/)). The training is provided by an experienced team of instructors from Pace University. 
-
-<logo>
+The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproject.org/). Students will learn about the project and develop mobile web sites / apps with jQuery Mobile. The week-long training includes: brainstorming, team building, mobile tech, product development, UX/UI, pitching, presenting etc. We also visit companies (Google, Microsoft), startups (AppFigures), and museum ([Sony Wonder Technology Lab](http://www.sonywondertechlab.com/)). The training is provided by an experienced team of instructors from Pace University. 
 
 # Schedule
 
-[Schedule]()
+[Schedule](http://summerscholars.herokuapp.com/)
 
 # Learning Material
 
