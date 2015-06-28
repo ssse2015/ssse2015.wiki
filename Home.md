@@ -8,9 +8,7 @@ The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproje
 
 [Schedule](http://summerscholars.herokuapp.com/)
 
-# Learning Material
-
-### Billion Oyster Project
+# Billion Oyster Project
 
 Dr. Birney from Pace University with former President Bill Clinton at a tour of the New York Harbor School and an event for the Billion Oyster Project event on Governor's Island. 
 
@@ -18,13 +16,17 @@ Dr. Birney from Pace University with former President Bill Clinton at a tour of 
 
 [Project brief](http://csis.pace.edu/~scharff/ssse2015/oysterbrief.pdf)
 
+# Learning Material
+
+### PDP2 (Product Development Project in 2 hours)
+
 ### jQuery Mobile
 
 [Lecture notes](http://csis.pace.edu/~scharff/ssse2014/mdssse2014.pdf)
 
 ### Team Building
 
-Take out your wallet exercise!
+Knowing each others with our fears, expectations or hopes
 
 Persona and hats
 
@@ -44,7 +46,7 @@ Persona and hats
 
 # Social media
 
-[Facebook group](https://www.facebook.com/groups/notif_t=like)
+[Facebook])
 
 # Showcase of the Projects
 
