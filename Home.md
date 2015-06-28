@@ -12,7 +12,11 @@ The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproje
 
 ### Billion Oyster Project
 
-[Lecture notes]()
+Dr. Birney from Pace University with former President Bill Clinton at a tour of the New York Harbor School and an event for the Billion Oyster Project event on Governor's Island. 
+
+![ssse2014logo](http://csis.pace.edu/~scharff/ssse2015/clinto.jpg)
+
+[Project brief](http://csis.pace.edu/~scharff/ssse2015/oysterbrief.pdf)
 
 ### jQuery Mobile
 
