@@ -36,6 +36,8 @@ Knowing each others with our fears, expectations or hopes
 
 Knowing each others - name and adjectives
 
+Marshmallow and spaghetti
+
 Persona and hats
 
 ### Technology
