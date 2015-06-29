@@ -26,7 +26,7 @@ Dr. Birney from Pace University with former President Bill Clinton at a tour of 
 
 [Slides](http://csis.pace.edu/~scharff/ssse2015/ssse2015.pdf)
 
-[code](http://csis.pace.edu/~scharff/ssse2015/code2015.zip)
+[Code](http://csis.pace.edu/~scharff/ssse2015/code2015.zip)
 
 ### Activities
 
