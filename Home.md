@@ -20,9 +20,11 @@ Dr. Birney from Pace University with former President Bill Clinton at a tour of 
 
 ### PDP2 (Product Development Project in 2 hours)
 
+[Slides](https://www.dropbox.com/s/zx8vv3hdnk425vw/pd1%20slides%20-%20ssse15.pptx?dl=0)
+
 ### jQuery Mobile
 
-[Lecture notes](http://csis.pace.edu/~scharff/ssse2014/mdssse2014.pdf)
+[Slides(http://csis.pace.edu/~scharff/ssse2015/ssse2015.pdf)
 
 ### Team Building
 
