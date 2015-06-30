@@ -64,8 +64,6 @@ Persona and hats
     
     * https://vid.me/ZDMJ
 
-[Android](http://developer.android.com/index.html)
-
 # Social media
 
 [Facebook])
