@@ -64,14 +64,14 @@ Persona and hats
 
 # Showcase of the Projects
 
-* [Team 1]()
+* [Team 1](https://github.com/ssse2014/ssse2015-1/wiki)
 
-* [Team 2]()
+* [Team 2](https://github.com/ssse2014/ssse2015-2/wiki)
 
-* [Team 3]()
+* [Team 3](https://github.com/ssse2014/ssse2015-3/wiki)
 
-* [Team 4]()
+* [Team 4](https://github.com/ssse2014/ssse2015-4/wiki)
 
-* [Team 5]()
+* [Team 5]((https://github.com/ssse2014/ssse2015-5/wiki)
 
 * [Team 6]()
