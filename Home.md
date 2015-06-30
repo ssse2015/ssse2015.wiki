@@ -48,13 +48,21 @@ Persona and hats
 
 ### Technology
 
-[jQuery Mobile](http://jquerymobile.com)
+* [jQuery Mobile](http://jquerymobile.com)
 
-[Github](http://github.com)
+* [Github](http://github.com)
 
-[Git](http://git-scm.com/)
+* [Git](http://git-scm.com/)
 
-[Azur]()
+* Dreamsparks and Azur
+
+  * Create a dreamsparks account https://www.dreamspark.com/
+
+    * https://vid.me/649r
+
+  * Create an Azur account 
+    
+    * https://vid.me/ZDMJ
 
 [Android](http://developer.android.com/index.html)
 
