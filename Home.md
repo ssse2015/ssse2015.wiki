@@ -72,6 +72,5 @@ Persona and hats
 
 * [Team 4](https://github.com/ssse2014/ssse2015-4/wiki)
 
-* [Team 5]((https://github.com/ssse2014/ssse2015-5/wiki)
+* [Team 5](https://github.com/ssse2014/ssse2015-5/wiki)
 
-* [Team 6]()
