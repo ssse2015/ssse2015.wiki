@@ -10,7 +10,7 @@ The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproje
 
 # Deliverables
 
-[Team wiki](https://github.com/ssse2014/ssse2015/wiki/Deliverables-Wiki)
+[Team wiki](https://github.com/ssse2015/ssse2015/wiki/Deliverables-Wiki)
 
 [Team presentation](https://github.com/ssse2015/ssse2015/wiki/Deliverables-Presentation)
 
