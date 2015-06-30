@@ -58,7 +58,7 @@ Persona and hats
 
   * Create a dreamsparks account https://www.dreamspark.com/
 
-    * https://vid.me/649r
+    * https://vid.me/5gxu
 
   * Create an Azur account 
     
