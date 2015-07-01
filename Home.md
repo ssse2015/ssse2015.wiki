@@ -64,6 +64,10 @@ Persona and hats
     
     * https://vid.me/ZDMJ
 
+  * Deploying on Azur from Git: https://www.youtube.com/watch?v=xBXXnQF4-CU
+
+  * Deploying on Azur from Github: https://www.youtube.com/watch?v=Yujkxw4-l7E
+
 # Social media
 
 * Hashtag: #SSSE15
