@@ -78,7 +78,7 @@ Persona and hats
 
 * [Instagram](http://instagram.com/paceseidenberg)
 
-* [https://www.facebook.com/pages/Seidenberg-Summer-Scholars-2015/373435219516645](Facebook SSSE 2015 Group)
+* [Facebook SSSE 2015 Group](https://www.facebook.com/pages/Seidenberg-Summer-Scholars-2015/373435219516645)
 
 # Showcase of the Projects
 
