@@ -56,7 +56,7 @@ Persona and hats
 
 * Dreamsparks and Azur
 
-  * Create a dreamsparks account https://www.dreamspark.com/
+  * Create a dreamsparks account at https://www.dreamspark.com/
 
     * https://vid.me/5gxu
 
@@ -66,7 +66,15 @@ Persona and hats
 
 # Social media
 
-[Facebook])
+* Hashtag: #SSSE15
+
+* [Facebook](http://facebook.com/seidenbergschool)
+
+* [Twitter](http://twitter.com/pace_seidenberg)
+
+* [Instagram](http://instagram.com/paceseidenberg)
+
+* [https://www.facebook.com/pages/Seidenberg-Summer-Scholars-2015/373435219516645](Facebook SSSE 2015 Group)
 
 # Showcase of the Projects
 
