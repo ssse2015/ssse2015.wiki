@@ -68,6 +68,13 @@ Persona and hats
 
   * Deploying on Azur from Github: https://www.youtube.com/watch?v=Yujkxw4-l7E
 
+#  Visits
+
+* Google
+* Microsoft
+* AppFigures
+
+
 # Social media
 
 * Hashtag: #SSSE15
