@@ -19,7 +19,16 @@
 ### Presentation
 
 * You should rehearse
+* Use as little text as possible
 * Test your app on whatever laptop you are using to demo
-* Presentation must be visual (powerpoint, prezi, video or whatever way you think works best)
+* End with thanking your audience and pause
+* Share your ideas in a positive way
+  * Instead of saying "We did not have the time to..." you can say "Our plan for the next phase is..."
+* Presentation must be visual (PowerPoint, Prezi or whatever way you think works best)
 * No longer than 5 minutes per team
 * Dress appropriately
+
+### Resources
+
+* Garr Reynolds
+* Lawrence Lessig
