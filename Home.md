@@ -4,6 +4,14 @@
 
 The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproject.org/). Students will learn about the project and develop mobile web sites / apps with jQuery Mobile. The week-long training includes: brainstorming, team building, mobile tech, product development, UX/UI, pitching, presenting etc. We also visit companies (Google, Microsoft), startups (AppFigures), and museum ([Sony Wonder Technology Lab](http://www.sonywondertechlab.com/)). The training is provided by an experienced team of instructors from Pace University. 
 
+# Billion Oyster Project
+
+Dr. Birney from Pace University with former President Bill Clinton at a tour of the New York Harbor School and an event for the Billion Oyster Project event on Governor's Island. 
+
+![ssse2014logo](http://csis.pace.edu/~scharff/ssse2015/clinto.jpg)
+
+[Project brief](http://csis.pace.edu/~scharff/ssse2015/oysterbrief.pdf)
+
 # Showcase of the Projects
 
 * [Team 1](https://github.com/ssse2015/ssse2015-1/wiki)
@@ -27,14 +35,6 @@ The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproje
 [Team wiki](https://github.com/ssse2015/ssse2015/wiki/Deliverables-Wiki)
 
 [Team presentation](https://github.com/ssse2015/ssse2015/wiki/Deliverables-Presentation)
-
-# Billion Oyster Project
-
-Dr. Birney from Pace University with former President Bill Clinton at a tour of the New York Harbor School and an event for the Billion Oyster Project event on Governor's Island. 
-
-![ssse2014logo](http://csis.pace.edu/~scharff/ssse2015/clinto.jpg)
-
-[Project brief](http://csis.pace.edu/~scharff/ssse2015/oysterbrief.pdf)
 
 # Learning Material
 
