@@ -50,15 +50,21 @@ Dr. Birney from Pace University with former President Bill Clinton at a tour of 
 
 ### Activities
 
-Knowing each others with our fears, expectations or hopes
+* Knowing each others with our fears, expectations or hopes
 
-[Brainstorming 101](http://csis.pace.edu/~scharff/ssse2014/brainstorming101.pdf)
+* [Brainstorming 101](http://csis.pace.edu/~scharff/ssse2014/brainstorming101.pdf)
 
-Knowing each others - name and adjectives
+* Knowing each others - name and adjectives
 
-Marshmallow and spaghetti
+* Marshmallow and spaghetti
 
-Persona and hats
+* Persona and hats
+
+* Progress board
+
+* Knowing each others with our fears, expectations or hopes (reflection)
+
+* Presentation rehearsal
 
 ### Technology
 
