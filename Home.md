@@ -16,6 +16,8 @@ The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproje
 
 * [Team 5](https://github.com/ssse2015/ssse2015-5/wiki)
 
+![](http://csis.pace.edu/~scharff/1.png) ![](http://csis.pace.edu/~scharff/2.png) ![](http://csis.pace.edu/~scharff/3.jpg) ![](http://csis.pace.edu/~scharff/4.png) ![](http://csis.pace.edu/~scharff/5.png)
+
 # Schedule
 
 [Schedule](http://summerscholars.herokuapp.com/)
@@ -101,6 +103,5 @@ Persona and hats
 * [Instagram](http://instagram.com/paceseidenberg)
 
 * [Facebook SSSE 2015 Group](https://www.facebook.com/pages/Seidenberg-Summer-Scholars-2015/373435219516645)
-
 
 
