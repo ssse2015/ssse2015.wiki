@@ -12,6 +12,8 @@ Dr. Birney from Pace University with former President Bill Clinton at a tour of 
 
 [Project brief](http://csis.pace.edu/~scharff/ssse2015/oysterbrief.pdf)
 
+[Presentation brief](http://csis.pace.edu/~scharff/ssse2015/oysterbrief1.pdf)
+
 # Showcase of the Projects
 
 * [Team 1](https://github.com/ssse2015/ssse2015-1/wiki)
