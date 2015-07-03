@@ -16,7 +16,7 @@ The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproje
 
 * [Team 5](https://github.com/ssse2015/ssse2015-5/wiki)
 
-![](http://csis.pace.edu/~scharff/ssse2015/1.png) ![](http://csis.pace.edu/~scharff/ssse2015/2.png) ![](http://csis.pace.edu/~scharff/ssse2015/3.jpg) ![](http://csis.pace.edu/~scharff/ssse2015/4.png) ![](http://csis.pace.edu/~scharff/ssse2015/5.png)
+![](http://csis.pace.edu/~scharff/ssse2015/1.png) ![](http://csis.pace.edu/~scharff/ssse2015/2.png) ![](http://csis.pace.edu/~scharff/ssse2015/3.jpg) ![] (http://csis.pace.edu/~scharff/ssse2015/5.png) (http://csis.pace.edu/~scharff/ssse2015/4.png) ![]
 
 # Schedule
 
