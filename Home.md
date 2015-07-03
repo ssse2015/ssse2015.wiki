@@ -4,6 +4,18 @@
 
 The theme for 2015 is the [Billion Oyster Project](http://www.billionoysterproject.org/). Students will learn about the project and develop mobile web sites / apps with jQuery Mobile. The week-long training includes: brainstorming, team building, mobile tech, product development, UX/UI, pitching, presenting etc. We also visit companies (Google, Microsoft), startups (AppFigures), and museum ([Sony Wonder Technology Lab](http://www.sonywondertechlab.com/)). The training is provided by an experienced team of instructors from Pace University. 
 
+# Showcase of the Projects
+
+* [Team 1](https://github.com/ssse2015/ssse2015-1/wiki)
+
+* [Team 2](https://github.com/ssse2015/ssse2015-2/wiki)
+
+* [Team 3](https://github.com/ssse2015/ssse2015-3/wiki)
+
+* [Team 4](https://github.com/ssse2015/ssse2015-4/wiki)
+
+* [Team 5](https://github.com/ssse2015/ssse2015-5/wiki)
+
 # Schedule
 
 [Schedule](http://summerscholars.herokuapp.com/)
@@ -73,7 +85,10 @@ Persona and hats
 * Google
 * Microsoft
 * AppFigures
-
+* Museum of Natural History
+* Central Park
+* Times Square
+* Statue of Liberty
 
 # Social media
 
@@ -87,15 +102,5 @@ Persona and hats
 
 * [Facebook SSSE 2015 Group](https://www.facebook.com/pages/Seidenberg-Summer-Scholars-2015/373435219516645)
 
-# Showcase of the Projects
 
-* [Team 1](https://github.com/ssse2015/ssse2015-1/wiki)
-
-* [Team 2](https://github.com/ssse2015/ssse2015-2/wiki)
-
-* [Team 3](https://github.com/ssse2015/ssse2015-3/wiki)
-
-* [Team 4](https://github.com/ssse2015/ssse2015-4/wiki)
-
-* [Team 5](https://github.com/ssse2015/ssse2015-5/wiki)
 
